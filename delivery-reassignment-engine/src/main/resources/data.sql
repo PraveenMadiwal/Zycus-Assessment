@@ -1,0 +1,1 @@
+-- Seed data is inserted by com.zycus.delivery.util.SeedDataLoader.
